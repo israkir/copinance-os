@@ -1,60 +1,22 @@
 # Installation
 
-Install **Copinance OS** (import name `copinance_os`, distribution name `copinance-os`) from source. You get a CLI (`copinance`) and a library wired through `create_container()` and `ResearchOrchestrator` — see [Architecture](../developer-guide/architecture) for how the pieces fit together.
-
-## Prerequisites
-
-- Python 3.11 or higher
-- `make` (optional, recommended)
+The distribution is `copinance-os`, the Python import is `copinance_os`, and the executable is
+`copinance`. Use Python 3.12 or newer, as required by the package metadata.
 
 ## Install from source
 
-**Recommended (with make):**
-```bash
-git clone https://github.com/copinance/copinance-os.git
-cd copinance-os
-make setup
-```
-
-`make setup` creates a virtual environment at `.venv`, installs all dependencies (yfinance, FRED client, edgartools for SEC/EDGAR, QuantLib for BSM Greeks), and sets up pre-commit hooks.
-
-**Manual:**
-```bash
-git clone https://github.com/copinance/copinance-os.git
-cd copinance-os
-python3 -m venv .venv
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-pip install -e ".[dev]"
-```
-
-## Verify
+From your checkout:
 
 ```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e '.[dev]'
+copinance --help
 copinance version
-# Or from the repo root without a full install:
-python -m copinance_os.interfaces.cli version
 ```
 
-Expected output:
-```
-Copinance OS v0.1.0
-```
+For a runtime-only installation, use `python -m pip install .`. The optional `ollama` and
+`plugins` extras install local Ollama client support and YAML plugin support respectively.
 
-## Optional dependencies
-
-**Local LLM support (Ollama):**
-```bash
-pip install -e ".[ollama]"
-```
-
-**Plugin system (PyYAML):**
-```bash
-pip install -e ".[plugins]"
-```
-
-## Next Steps
-
-- [Quick Start](quickstart) — Run your first analysis
-- [Configuration](configuration) — LLM keys, FRED, EDGAR, cache
-- [Using as a Library](library) — Integrate into your app
-- [CLI Reference](../user-guide/cli) — Full command reference
+Continue with [Quick start](quickstart), [Configuration](configuration), or the
+[library guide](library).

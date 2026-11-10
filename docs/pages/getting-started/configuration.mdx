@@ -144,7 +144,8 @@ Structured logging uses **structlog** over the standard library `logging` module
 
 `Settings` reads these from the environment (and from `.env` when present), same as other `COPINANCEOS_*` fields.
 
-Job timeout for executors: **`COPINANCEOS_DEFAULT_ANALYSIS_TIMEOUT`** (seconds, default `300`). `COPINANCEOS_ENABLE_AGENT_ANALYSIS` is loaded but **unused** (question-driven is gated by LLM config, not this flag). `COPINANCEOS_APP_NAME` / `COPINANCEOS_ENVIRONMENT` are metadata only.
+Job timeout for executors is set by `COPINANCEOS_DEFAULT_ANALYSIS_TIMEOUT` in seconds and defaults
+to 300. Question-driven analysis requires LLM configuration.
 
 ### CLI
 

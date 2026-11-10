@@ -1,22 +1,21 @@
 # Examples
 
-End-to-end worked scenarios showing how Copinance OS handles real research tasks. Each example is self-contained — you can run the commands as shown after [installation](getting-started/installation) and [configuration](getting-started/configuration).
+End-to-end worked scenarios showing how Copinance OS handles real research tasks. Each example is self-contained — you can run the commands as shown after [installation](/getting-started/installation) and [configuration](/getting-started/configuration).
 
 ## Scenarios
 
 | Example | What it shows |
 |---------|--------------|
-| [Equity Deep Dive](examples/equity-deep-dive) | Deterministic equity analysis → question-driven follow-up → SEC filings |
-| [Macro Dashboard](examples/macro-dashboard) | Full macro regime run, FRED indicators, yield curve, credit spreads |
-| [Options Session](examples/options-session) | Options chain snapshot with BSM Greeks, positioning questions |
+| [Equity Deep Dive](/examples/equity-deep-dive) | Deterministic equity analysis → question-driven follow-up → SEC filings |
+| [Macro Dashboard](/examples/macro-dashboard) | Full macro regime run, FRED indicators, yield curve, credit spreads |
+| [Options Session](/examples/options-session) | Options chain snapshot with BSM Greeks, positioning questions |
 
 ## Prerequisites
 
-All examples assume `make setup` has been run and an LLM key is configured. Deterministic analysis (no `--question`) works without an LLM key.
+Install OS before running the examples. Configure an LLM key for question-driven examples and provider credentials for examples that use those providers.
 
 ```bash
 # Minimum for deterministic analysis
-make setup
 source .venv/bin/activate
 
 # Add to .env for question-driven and SEC examples

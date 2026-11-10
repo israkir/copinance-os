@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Docs**: Trimmed and updated the getting-started, configuration, installation, library, examples and analysis-reference pages.
+
 ### Added
 
 - **Engine — fact injection + null providers**: `MarketFacts`, `FactBasedMarketProvider`, `FactBasedMacroProvider`, and fail-closed `Null*DataProvider` types (`data/providers/facts.py`) for in-process computational use without vendor network I/O. Public exports from `copinance_os` / `data.providers`. New `create_engine_container()` helper. Optional `COPINANCE_USE_MARKET_FACTS` gate (`market_facts.py`) refuses covered YFinance quote/historical/option_chain fetches when a host already owns those observations. Unit tests under `tests/unit/data/`.
