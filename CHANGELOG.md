@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Docs/config**: Agent guidance states the standalone role; the unused `e2e` pytest marker is removed.
 - **Docs**: Trimmed and updated the getting-started, configuration, installation, library, examples and analysis-reference pages.
 
 ### Added

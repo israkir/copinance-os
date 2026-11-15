@@ -118,7 +118,6 @@ filterwarnings = [
 markers = [
     "unit: Unit tests",
     "integration: Integration tests",
-    "e2e: End-to-end tests",
     "slow: Slow running tests",
     "llm: Opt-in tests that call a real LLM provider (needs an API key; not run by default)",
 ]
