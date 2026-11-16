@@ -27,6 +27,9 @@ make lint format-check type-check test-unit
 pytest -m integration            # network-touching, opt-in; run only when a provider changes
 ```
 
+Tests follow the [testing contract](../copinance-platform/docs/content/testing/index.mdx); the
+default run is `-m unit` without coverage (`--no-cov`).
+
 Architecture (hexagonal: `domain` / `data` / `infra` / `core` / `interfaces`) is in
 [`docs/pages/developer-guide/architecture.mdx`](docs/pages/developer-guide/architecture.mdx).
 

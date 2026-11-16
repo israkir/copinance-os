@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Tests**: Everything under `tests/unit` is marked `unit` by a directory conftest; coverage is no longer forced by default `addopts` (make targets and CI pass it explicitly); the empty integration CI job is removed. Testing follows the family testing contract.
 - **Docs/config**: Agent guidance states the standalone role; the unused `e2e` pytest marker is removed.
 - **Docs**: Trimmed and updated the getting-started, configuration, installation, library, examples and analysis-reference pages.
 
