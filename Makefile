@@ -16,14 +16,14 @@ DOCS_TARGETS := docs docs-serve
 UTILITY_TARGETS := cli version
 CLEAN_TARGETS := clean clean-cache clean-cache-data clean-venv clean-docs
 
-MIN_PYTHON := 3.11
+MIN_PYTHON := 3.12
 
-# Prefer PYTHON if set; otherwise pick the newest available 3.11+.
+# Prefer PYTHON if set; otherwise pick a supported interpreter.
 ifndef PYTHON
 PYTHON := $(shell \
-	for candidate in python3.13 python3.12 python3.11 python3; do \
+	for candidate in python3.13 python3.12 python3; do \
 		command -v $$candidate >/dev/null 2>&1 || continue; \
-		$$candidate -c 'import sys; raise SystemExit(0 if sys.version_info >= (3, 11) else 1)' 2>/dev/null && { echo $$candidate; break; }; \
+		$$candidate -c 'import sys; raise SystemExit(0 if sys.version_info >= (3, 12) else 1)' 2>/dev/null && { echo $$candidate; break; }; \
 	done)
 endif
 VENV := .venv
@@ -69,7 +69,7 @@ define require_python_11_plus
 		fi; \
 		exit 1; \
 	fi; \
-	if ! $(PYTHON) -c 'import sys; raise SystemExit(0 if sys.version_info >= (3, 11) else 1)' 2>/dev/null; then \
+	if ! $(PYTHON) -c 'import sys; raise SystemExit(0 if sys.version_info >= (3, 12) else 1)' 2>/dev/null; then \
 		found=$$($(PYTHON) --version 2>&1 || echo "unknown"); \
 		printf "$(RED)error:$(RESET) $(CYAN)$(PYTHON)$(RESET) is too old ($$found).\n\n"; \
 		printf "  Required:  Python $(MIN_PYTHON)+\n\n"; \
@@ -84,7 +84,7 @@ endef
 define explain_pip_install_failure
 	status=$$?; \
 	printf "\n$(RED)error:$(RESET) Failed to install the package in editable mode.\n\n"; \
-	if $(VENV_BIN)/python -c 'import sys; raise SystemExit(0 if sys.version_info >= (3, 11) else 1)' 2>/dev/null; then :; else \
+	if $(VENV_BIN)/python -c 'import sys; raise SystemExit(0 if sys.version_info >= (3, 12) else 1)' 2>/dev/null; then :; else \
 		found=$$($(VENV_BIN)/python --version 2>&1 || echo "unknown"); \
 		printf "Cause: virtualenv Python is too old ($$found; need $(MIN_PYTHON)+).\n\n"; \
 		printf "Fix:\n"; \
@@ -143,7 +143,7 @@ venv: ## Create a Python virtual environment; then run: . .venv/bin/activate
 	@$(VENV_BIN)/python --version
 
 setup: venv ## Set up development environment (create venv and install dev dependencies)
-	@if ! $(VENV_BIN)/python -c 'import sys; raise SystemExit(0 if sys.version_info >= (3, 11) else 1)' 2>/dev/null; then \
+	@if ! $(VENV_BIN)/python -c 'import sys; raise SystemExit(0 if sys.version_info >= (3, 12) else 1)' 2>/dev/null; then \
 		found=$$($(VENV_BIN)/python --version 2>&1 || echo "unknown"); \
 		printf "$(RED)error:$(RESET) Existing $(CYAN)$(VENV)$(RESET) uses $$found, but Python $(MIN_PYTHON)+ is required.\n\n"; \
 		printf "Recreate it with a supported interpreter:\n"; \

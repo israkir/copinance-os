@@ -10,7 +10,7 @@ Deterministic finance stays in `data` and `domain`. LLMs explain, route, and nar
 
 ```bash
 cd docs
-npm install
+npm ci
 npm run dev
 ```
 
