@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **CI**: The release workflow builds from the release tag instead of the commit before the version bump, accepts a pushed `v*` tag without tagging again, checks that the package version matches the tag, and fails when publishing fails. Checkout and setup actions run on Node 24.
 - **SEC filings**: The parsed filing date in the edgartools provider has an explicit `date` type; no behaviour change.
 - **Docs/config**: Simplified the optional environment example, removed blank active LLM credentials, and clarified defaults and local docs installation.
 - **Tests**: Everything under `tests/unit` is marked `unit` by a directory conftest; coverage is no longer forced by default `addopts` (make targets and CI pass it explicitly); the empty integration CI job is removed. Testing follows the family testing contract.
