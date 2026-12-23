@@ -6,6 +6,8 @@ repository. Family rules and the agent contract are in the
 [family agent contract](../copinance-platform/docs/content/agents/index.mdx); this file adds only
 what is specific here. Start with [`README.md`](README.md) and the [manifesto](MANIFESTO.md).
 
+Open work and requests to other repositories: the [family backlog](../copinance-platform/docs/content/agents/backlog.mdx), with this repository's items in `backlog/`.
+
 ## Charter
 
 **Owns:** provider-neutral research calculations (indicators, Greeks, regime logic, positioning),
