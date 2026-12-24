@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Docs**: The README, manifesto and docs footer say that Copinance OS is for information only, not investment advice.
 - **Docs/config**: `AGENTS.md` points to the family product backlog for open work.
 - **CI**: The release workflow builds from the release tag instead of the commit before the version bump, accepts a pushed `v*` tag without tagging again, checks that the package version matches the tag, and fails when publishing fails. Checkout and setup actions run on Node 24.
 - **SEC filings**: The parsed filing date in the edgartools provider has an explicit `date` type; no behaviour change.

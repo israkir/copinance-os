@@ -225,6 +225,7 @@ Excellence in core capabilities, extensibility for everything else.
 ## What I'm NOT Building
 
 - **NOT a trading platform** — so your judgment stays central, not automated away
+- **NOT an investment adviser** — so it explains what the data says, and the decision stays yours
 - **NOT a data provider** — so you choose your sources and aren't locked into ours
 - **NOT a complete application** — so builders can shape the experience their users actually need
 - **NOT a get-rich-quick scheme** — so the work of understanding markets stays honest
