@@ -2,23 +2,23 @@
 
 A standalone research library and CLI: a deterministic financial research engine with an LLM
 explanation layer on top. It is not a hosted product and depends on no other Copinance
-repository. Family rules and the agent contract are in the
-[family agent contract](../copinance-platform/docs/content/agents/index.mdx); this file adds only
+repository. Copinance rules and the agent contract are in the
+[Copinance agent contract](../copinance-platform/docs/content/agents/index.mdx); this file adds only
 what is specific here. Start with [`README.md`](README.md) and the [manifesto](MANIFESTO.md).
 
-Open work and requests to other repositories: the [family backlog](../copinance-platform/docs/content/agents/backlog.mdx), with this repository's items in `backlog/`.
+Open work and requests to other repositories: the [Copinance backlog](../copinance-platform/docs/content/agents/backlog.mdx), with this repository's items in `backlog/`.
 
 ## Charter
 
 **Owns:** provider-neutral research calculations (indicators, Greeks, regime logic, positioning),
 provider adapters for the CLI and embedding hosts, tool definitions for the explanation layer.
 
-**Does not own:** storage of record, users, auth, scheduling, or the family's market facts.
-No family repository depends on it today. A host that embeds it passes storage, cache and
+**Does not own:** storage of record, users, auth, scheduling, or Copinance's market facts.
+No Copinance repository depends on it today. A host that embeds it passes storage, cache and
 configuration in through `create_container()`; the library assumes nothing about its host.
 
 **Extension rule:** new analysis is a pure domain function plus a tool that exposes it. A
-capability that needs a database, a user or a schedule belongs in a host, not here. A family product that wants it again
+capability that needs a database, a user or a schedule belongs in a host, not here. A Copinance product that wants it again
 consumes it as a pinned library and still gets market facts from Market, not from OS providers.
 
 ## Commands (repo root)
@@ -43,5 +43,5 @@ Architecture (hexagonal: `domain` / `data` / `infra` / `core` / `interfaces`) is
    output and never substitutes for pricing, risk or ingestion.
 3. **Pydantic models at boundaries.** No untyped DataFrames across module lines.
 4. **No releases yet.** Every change stays in `CHANGELOG.md` `[Unreleased]`; do not tag a version.
-5. Ask first before a new dependency, a tagged release, or any assumption about another family
+5. Ask first before a new dependency, a tagged release, or any assumption about another Copinance
    repository (none depends on this one now).
