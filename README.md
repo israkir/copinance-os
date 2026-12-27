@@ -3,6 +3,7 @@
 Copinance OS is a Python research library and command-line tool. Deterministic analysis covers
 equities, listed options, aggregate positioning and macro context. Question-driven analysis
 uses a configured model to interpret tool results. It is for information only, not investment advice.
+The [Copinance](https://copinance.com/) products are separate applications.
 
 ## Start from source
 

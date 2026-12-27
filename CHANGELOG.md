@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **Docs**: The README and the first docs page link to `copinance.com` and say that the Copinance products are separate applications.
 - **CI**: A newer push cancels the checks of an older one, both jobs have a time limit and run side by side, and the workflow token is read-only.
 - **Docs/config**: `AGENTS.md` calls the products and shared services Copinance, not the family.
 - **Docs**: The README, manifesto and docs footer say that Copinance OS is for information only, not investment advice.
