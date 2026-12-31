@@ -30,7 +30,7 @@ COPINANCEOS_GEMINI_API_KEY=your-api-key-here
 **Model selection (optional):** If `COPINANCEOS_GEMINI_MODEL` is unset, the loader uses **`gemini-1.5-pro`**. Set a different id when you want speed or a newer snapshot:
 
 ```bash
-COPINANCEOS_GEMINI_MODEL=gemini-2.5-flash
+COPINANCEOS_GEMINI_MODEL=gemini-3.5-flash-lite
 ```
 
 **Text streaming (CLI):** For question-driven runs, pass **`--stream`** on the **`analyze`** group (before the subcommand) or **`--stream`** on generic research (`copinance --stream "…"`). **`--json`** disables streaming. Output prints to stdout as tokens arrive; run metadata and saved JSON still appear after. See [Using as a Library — LLM text streaming](library#llm-text-streaming-library--llmprovider) for **`LLMConfig`** and programmatic use.
@@ -180,7 +180,7 @@ If you skip `configure_logging`, third-party defaults may apply; Copinance logge
 COPINANCEOS_LLM_PROVIDER=gemini
 COPINANCEOS_GEMINI_API_KEY=AIzaSy...your-key
 # Optional — omit to use gemini-1.5-pro
-# COPINANCEOS_GEMINI_MODEL=gemini-2.5-flash
+# COPINANCEOS_GEMINI_MODEL=gemini-3.5-flash-lite
 COPINANCEOS_FRED_API_KEY=your-fred-key
 # Optional — SEC/EDGAR (edgartools); override default identity for production
 # EDGAR_IDENTITY="Your Name you@company.com"
